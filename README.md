@@ -1,6 +1,6 @@
 # My Portfolio
 
-My personal developer portfolio, built from the ground up as a full-stack Next.js application — not a template, not a theme.
+My personal developer portfolio, built from the ground up as a full-stack Next.js application.
 
 ## Live Site
 [https://christian-elias.vercel.app/]
