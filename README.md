@@ -2,9 +2,6 @@
 
 My personal developer portfolio, built from the ground up as a full-stack Next.js application.
 
-## Live Site
-[https://christian-elias.vercel.app/]
-
 ## Tech Stack
 - **Framework:** Next.js (App Router) + TypeScript
 - **Styling:** Tailwind CSS v4, shadcn/ui (Base UI, New York style) — fully semantic design tokens, no hardcoded colors
