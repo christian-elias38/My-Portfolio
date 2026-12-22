@@ -11,6 +11,7 @@ My personal developer portfolio, built from the ground up as a full-stack Next.j
 
 ## Features
 - Custom burgundy/warm-earth-tone design system enforced through shadcn CSS variables
+- 3D interactive elements rendered with React Three Fiber
 
 ## Notable Engineering Challenges
 - Migrated through Prisma v7's breaking changes
